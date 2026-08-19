@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <AnalysisLevel>latest</AnalysisLevel>
+    <Authors>Filipe Alan Elias</Authors>
+    <Company>Filipe Alan Elias</Company>
+    <Copyright>Copyright © 2026 Filipe Alan Elias</Copyright>
+    <Version>0.1.0</Version>
+  </PropertyGroup>
+</Project>

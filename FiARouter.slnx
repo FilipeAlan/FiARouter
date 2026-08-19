@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FiARouter.Api/FiARouter.Api.csproj" />
+    <Project Path="src/FiARouter.Core/FiARouter.Core.csproj" />
+    <Project Path="src/FiARouter.Providers/FiARouter.Providers.csproj" />
+    <Project Path="src/FiARouter.Routing/FiARouter.Routing.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FiARouter.Tests/FiARouter.Tests.csproj" />
+  </Folder>
+</Solution>
